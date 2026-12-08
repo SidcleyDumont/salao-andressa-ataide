@@ -50,3 +50,10 @@
   text-underline-offset: 5px;
   text-shadow: 0 2px 5px rgba(0, 0, 0, 0.8);
 }
+
+
+/* Localização do salão */
+.location-link{display:inline-block;font-size:12px;color:#795a45;font-weight:700;text-decoration:underline;text-decoration-color:#c8a88f;text-underline-offset:4px}
+.location-link:hover{color:#b58c69}
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:480px){.contact-actions{flex-direction:column;align-items:flex-start}}
