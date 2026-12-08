@@ -13,3 +13,40 @@
 .gallery-grid img,.gallery-grid img:first-child{width:100%;height:340px;object-fit:cover;display:block}
 @media(max-width:800px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-grid img,.gallery-grid img:first-child{height:260px}.gallery-grid img:last-child{display:block}}
 @media(max-width:480px){.gallery-grid img,.gallery-grid img:first-child{height:205px}}
+
+
+/* Ajustes de contraste da Hero */
+.hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(25, 17, 14, 0.90) 0%,
+    rgba(25, 17, 14, 0.68) 56%,
+    rgba(25, 17, 14, 0.35) 100%
+  );
+}
+
+/* Botão principal da Hero */
+.hero .button-dark {
+  background: #e8c5a5;
+  color: #302019;
+  border: 1px solid #f3d9c1;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.25);
+  font-weight: 800;
+}
+
+.hero .button-dark:hover {
+  background: #f5ddc7;
+  color: #251811;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* Link secundário da Hero */
+.link-light {
+  font-size: 11px;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #d9b99e;
+  text-underline-offset: 5px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.8);
+}
